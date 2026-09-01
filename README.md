@@ -16,15 +16,15 @@
 
 ## Projetos em destaque
 
-:construction: Em publicacao - os repositorios abaixo estao sendo organizados e serao linkados aqui assim que estiverem no ar.
+:construction: 1 de 5 repositorios ja esta no ar - os demais serao linkados aqui conforme forem publicados.
 
 | Repositorio | O que faz |
 |---|---|
+| [`zabbix-ansible-infrastructure`](https://github.com/joemersontp/zabbix-ansible-infrastructure) | Stack completa de monitoramento e automacao (Zabbix + Ansible + Semaphore) para ambiente hibrido Windows/Linux, com arquitetura, decisoes tecnicas e troubleshooting real documentados |
 | `hyperv-monitoring-scripts` | PowerShell para replicacao e alertas de disco em cluster Hyper-V de 2 nos |
 | `nodered-plc-collector` | Pipeline Node-RED coletando dados de PLC para MySQL, visualizado no Grafana |
 | `grafana-industrial-dashboard` | Dashboards de chao de fabrica com datasources e alertas provisionados |
 | `xibo-cms-stack` | Sinalizacao digital self-hosted via Docker em Ubuntu 22.04 |
-| `ansible-zabbix-stack` | Playbooks Ansible para stack de monitoramento Zabbix + Grafana |
 
 ## Contato
 
